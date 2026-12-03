@@ -1,10 +1,13 @@
 # Coinstellation
 
+> [!IMPORTANT]
+> **Retired standalone demo · no longer maintained.** WalletWall retired Coinstellation's standalone entry page: `/coinstellation` and `coinstellation.walletwall.org` now redirect to Quantum Intelligence. This repository is kept as a historical, fixture-only demo of that retired standalone surface. For current status, see [What you can use today](https://docs.walletwall.org/concepts/product-status).
+
 Coinstellation is a read-only wallet and entity relationship graph. Click any node to inspect its type, demo address, and connections to other entities — wallets, tokens, DeFi protocols, NFT collections, and counterparties — all from a single interactive SVG surface. Nodes can also carry an anomaly ring, a separate indicator (not a node type) flagging a pattern noted in this demo's fixture data.
 
 This is a public-safe conceptual demonstration built by the WalletWall org to show how Coinstellation's wallet-relationship graph reads, using static fixtures rather than WalletWall's live provider pipeline. It is not the complete production application — see [`docs/PUBLIC_SAFE_SCOPE.md`](docs/PUBLIC_SAFE_SCOPE.md) for exactly what is and isn't in scope here. Nothing here is custody, execution, or investment advice, and conceptual demo output should not be read as equivalent to production analysis.
 
-Coinstellation is part of the [WalletWall](https://walletwall.org) analytics suite.
+Coinstellation remains a WalletWall Intelligence product: in the hosted [WalletWall](https://walletwall.org) application, its relationship graph opens from a wallet's context.
 
 > **No wallet connection required.** Coinstellation never asks for private keys, seed phrases, or transaction signatures. All data is read-only from static fixture data unless wired by the user to their own read-only source.
 
@@ -69,11 +72,11 @@ See `docs/DATA_FIXTURES.md` for the full fixture schema.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+This repository is no longer maintained and is not accepting contributions. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Security
 
-See [SECURITY.md](SECURITY.md). To report a vulnerability, open a GitHub Security Advisory or email security@walletwall.org.
+See [SECURITY.md](SECURITY.md). To raise a security concern, follow the [WalletWall organization security policy](https://github.com/Wallet-Wall/.github/blob/main/SECURITY.md).
 
 ## Data Attribution
 
