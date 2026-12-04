@@ -1,7 +1,7 @@
 # Coinstellation
 
-> [!IMPORTANT]
-> **Retired standalone demo · no longer maintained.** WalletWall retired Coinstellation's standalone entry page: `/coinstellation` and `coinstellation.walletwall.org` now redirect to Quantum Intelligence. This repository is kept as a historical, fixture-only demo of that retired standalone surface. For current status, see [What you can use today](https://docs.walletwall.org/concepts/product-status).
+> [!NOTE]
+> **Supported public demonstration · lightweight maintenance.** This repository is a fixture-only reference implementation of Coinstellation for developers, researchers and potential integration partners. It does not reproduce the complete production implementation. Coinstellation remains an active WalletWall Intelligence capability; only its standalone entry page was retired (`/coinstellation` and `coinstellation.walletwall.org` redirect to Quantum Intelligence). For current status, see [What you can use today](https://docs.walletwall.org/concepts/product-status).
 
 Coinstellation is a read-only wallet and entity relationship graph. Click any node to inspect its type, demo address, and connections to other entities — wallets, tokens, DeFi protocols, NFT collections, and counterparties — all from a single interactive SVG surface. Nodes can also carry an anomaly ring, a separate indicator (not a node type) flagging a pattern noted in this demo's fixture data.
 
@@ -72,7 +72,7 @@ See `docs/DATA_FIXTURES.md` for the full fixture schema.
 
 ## Contributing
 
-This repository is no longer maintained and is not accepting contributions. See [CONTRIBUTING.md](CONTRIBUTING.md).
+This repository receives lightweight maintenance. See [CONTRIBUTING.md](CONTRIBUTING.md) for the contributions that fit.
 
 ## Security
 
