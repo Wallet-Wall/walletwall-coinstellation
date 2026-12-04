@@ -1,9 +1,12 @@
+# Security-only dependency maintenance: open-pull-requests-limit 0 turns off routine
+# version-update pull requests. Dependabot alerts and security updates are unaffected.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: "/"
     schedule:
       interval: weekly
+    open-pull-requests-limit: 0
     groups:
       npm-minor-patch:
         update-types:
@@ -14,6 +17,7 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+    open-pull-requests-limit: 0
     groups:
       actions-minor-patch:
         update-types:
